@@ -1,0 +1,47 @@
+<html>
+<head>
+  <title>TACHOS</title>
+</head>
+<body bgcolor="green">
+  <!-- Imagen decorativa o logo -->
+  <div align="center">
+    <!-- Reemplaza 'ruta/imagen.jpg' con tu imagen -->
+    <img src="ima1.jpg" width="150" height="150">
+  </div>
+
+  <!-- Título -->
+  <h2 align="center" style="color: white; font-family: Arial;">REGISTRO DE PRODUCCION DE LADRILLOS ECOLOGICOS</h2>
+
+  <!-- Formulario -->
+  <div style="background-color: rgb(134, 232, 245); width: 800px; height: auto; margin: 0 auto; border-radius: 10px; padding: 20px;">
+    <form method="post">
+
+      <p><label>FECHA DE PRODUCCIÓN:</label><br>
+      <input type="date" name="fecha"></p>
+
+      <p><label>CANTIDAD DE LADRILLOS:</label><br>
+      <input type="number" name="cantidad"></p>
+
+      <p><label>TIPO DE PLÁSTICO:</label><br>
+      <input type="text" name="tipo"></p>
+
+      <p><label>COLOR DEL LADRILLO:</label><br>
+      <input type="color" name="color"></p>
+
+      <p><label>PESO DE PLÁSTICO (KG):</label><br>
+      <input type="number" name="peso"> KG</p>
+
+      <p><label>RESPONSABLE:</label><br>
+      <input type="text" name="responsable"></p>
+
+      <p><label>COSTO APROXIMADO ($):</label><br>
+      <input type="number" step="0.01" name="costo"></p>
+
+      <p><label>OBSERVACIONES:</label><br>
+      <textarea name="observaciones" rows="3" cols="50" placeholder="Ej: Botellas dañadas..."></textarea></p>
+
+      <p align="center"><input type="submit" value="ENVIAR"></p>
+    </form>
+  </div>
+</body>
+</html>
